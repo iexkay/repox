@@ -74,7 +74,7 @@ const DEFAULT_LINKS = [
     {
         id: "mock-7",
         title: "Driver Booster Pro",
-        url: "https://www.iobit.com/es/driver-booster.php",
+        url: "https://is.gd/6BqOGY",
         category: "Herramientas",
         size: "21.37 MB",
         description: "Programa para descargar e instalar automáticamente los controladores faltantes o desactualizados de tu PC.",
