@@ -44,7 +44,7 @@ const DEFAULT_LINKS = [
     {
         id: "mock-4",
         title: "Microsoft Activation Scripts | MAS",
-        url: "https://dev.azure.com/massgrave/Microsoft-Activation-Scripts/_apis/git/repositories/Microsoft-Activation-Scripts/items?path=/MAS/All-In-One-Version-KL/MAS_AIO.cmd&download=true",
+        url: "https://is.gd/z53bpu",
         category: "Herramientas",
         size: "1.2 KB",
         description: "Script oficial MAS All-in-One para activación de Windows y Office mediante PowerShell de forma limpia.",
