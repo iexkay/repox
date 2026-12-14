@@ -54,7 +54,7 @@ const DEFAULT_LINKS = [
     {
         id: "mock-5",
         title: "Ventoy",
-        url: "https://ia902900.us.archive.org/10/items/ventoy-1.1.12-windows/ventoy-1.1.12-windows.zip",
+        url: "https://is.gd/MCCHKJ",
         category: "Herramientas",
         size: "15.9 MB",
         description: "Permite crear una memoria USB booteable con múltiples sistemas operativos sin formatear de nuevo.",
